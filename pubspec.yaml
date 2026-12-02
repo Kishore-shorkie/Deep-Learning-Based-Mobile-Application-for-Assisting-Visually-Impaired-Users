@@ -1,0 +1,41 @@
+name: visual_assist_project
+description: A Flutter application to assist visually impaired users using YOLOv8 object detection and OCR.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Camera for live video feed
+  camera: ^0.10.5+9
+
+  # TensorFlow Lite to run YOLOv8 model
+  tflite_flutter: ^0.11.0
+
+  # OCR (text recognition)
+  google_mlkit_text_recognition: ^0.11.0
+
+  # Text to Speech for audio feedback
+  flutter_tts: ^3.8.5
+
+  # Image processing
+  image: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/yolov8n.tflite
